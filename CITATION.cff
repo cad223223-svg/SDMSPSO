@@ -21,3 +21,25 @@ authors:
     given-names: Jeng-Shyang
     email: 100112@nuist.edu.cn
 
+preferred-citation:
+  type: article
+  title: "Synergistic dual-scale multi-surrogate particle swarm optimization for high-dimensional expensive optimization"
+  authors:
+    - family-names: Liu
+      given-names: Min
+    - family-names: Cai
+      given-names: An-Di
+    - family-names: Peng
+      given-names: Yun-Feng
+    - family-names: Chu
+      given-names: Shu-Chuan
+    - family-names: Zhong
+      given-names: Chen
+    - family-names: Xiao
+      given-names: Han
+    - family-names: Pan
+      given-names: Jeng-Shyang
+  journal: "Expert Systems with Applications"
+  volume: 334
+  year: 2027
+  doi: 10.1016/j.eswa.2026.134902

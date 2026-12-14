@@ -107,8 +107,11 @@ The diagnostic held-out objective calls used for the paper's surrogate-error/TR 
 
 Please cite the associated manuscript and PlatEMO:
 
-The repository's `CITATION.cff` cites software version 1.1.0. Article DOI,
-volume, and pages are not guessed in this release.
+**SDMSPSO paper.** Liu, M., Cai, A.-D., Peng, Y.-F., Chu, S.-C., Zhong, C., Xiao, H., & Pan, J.-S. (2027). Synergistic dual-scale multi-surrogate particle swarm optimization for high-dimensional expensive optimization. *Expert Systems with Applications*, 334 (Part F), Article 134902. [doi:10.1016/j.eswa.2026.134902](https://doi.org/10.1016/j.eswa.2026.134902).
+
+The repository's `CITATION.cff` retains the citation metadata for software version 1.1.0 and lists the paper as the preferred citation.
+
+**PlatEMO.**
 
 ```bibtex
 @article{Tian2017PlatEMO,
